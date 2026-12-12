@@ -1,5 +1,5 @@
 /* حبل النجاة — Service Worker: يخلّي التطبيق يفتح بسرعة وبدون إنترنت. غيّر VERSION لما تحدّث الملفات. */
-const VERSION = 'habl-v58';
+const VERSION = 'habl-v64';
 const RUNTIME = 'malaaz-runtime-v1';
 const CORE = ['./', './index.html', './manifest.webmanifest', './hn-192.png', './hn-512.png', './hn-maskable-512.png', './hn-apple-180.png'];
 
